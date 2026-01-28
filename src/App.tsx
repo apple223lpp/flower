@@ -6,7 +6,7 @@ import Calls from './pages/Calls';
 import Feeds from './pages/Feeds';
 import Wallet from './pages/Wallet';
 import Shorts from './pages/Shorts';
-import Chat from './pages/Chat';
+import Chat from './pages/Chat'; 
 
 const App: React.FC = () => {
   return (
